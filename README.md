@@ -1,7 +1,5 @@
 ### Bonjour, moi c'est Berat 👋
 
-Ce qui m'attire dans l'informatique, c'est de pouvoir parler la même langue que l'ordinateur et comprendre ce qu'il dit.
-
 Je suis en **BUT Informatique à l'IUT de Laval**, après un bac **STI2D SIN**. Ce que j'aime le plus : les interfaces, comprendre la logique des algorithmes, et les projets avec un côté hardware.
 
 🔎 **Je cherche un stage en développement de 8 à 12 semaines à partir du 12 avril 2027.**
